@@ -1,0 +1,26 @@
+{
+  "n_patches": 1084,
+  "threshold": 0.8,
+  "source": "clear",
+  "split": "train",
+  "pixel": {
+    "precision": 0.6299408845070967,
+    "recall": 0.5729925529836468,
+    "f1": 0.6001187171177549,
+    "iou": 0.4286925787607916,
+    "accuracy": 0.9694652486991179,
+    "auc": 0.9288150960988772
+  },
+  "tolerant": {
+    "precision": 0.7008492893563087,
+    "recall": 0.6202880592522709,
+    "f1": 0.6581124150051675
+  },
+  "area_ha": {
+    "train_all": {
+      "predicted": 25839.25,
+      "hansen": 28407.350000000002
+    }
+  },
+  "false_alarm_ha_on_no_loss_patches": 190.83
+}

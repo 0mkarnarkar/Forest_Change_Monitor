@@ -1,0 +1,8 @@
+numpy<2.5
+scipy
+torch
+rasterio
+pyproj
+pillow
+streamlit>=1.50
+pytest

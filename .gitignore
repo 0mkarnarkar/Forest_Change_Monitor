@@ -1,0 +1,25 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Raw satellite patch dataset (~1.5 GB)
+data/
+
+# Oversized intermediate resume checkpoint (>100 MB GitHub limit)
+# Pretrained best checkpoints (runs/exp1/best.pt & runs/exp2_attn/best.pt) remain tracked.
+runs/**/last.pt
+
+# Build zips, report PDFs & LaTeX artifacts (kept locally only)
+Forest_Change_Monitor_Project_Report.pdf
+Forest_Change_Monitor_Presentation.pdf
+RAIT_Major_Project_LaTeX/
+RAIT_Major_Project_LaTeX_Filled.zip
